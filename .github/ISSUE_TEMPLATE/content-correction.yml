@@ -1,0 +1,37 @@
+name: 内容纠错
+description: 报告章节、术语、示例、图示或链接中的错误、过时内容与表述问题
+title: "[纠错] "
+labels:
+  - documentation
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢提交纠错！请尽量写清页面位置和可核验的依据，方便核对与修订。
+  - type: input
+    id: page
+    attributes:
+      label: 涉及页面或章节
+      description: 页面链接，或章节号 + 小节号
+      placeholder: 例如：第 4 章 4.2 /learn/04-testing-concepts-principles/
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题描述
+      description: 哪里不对？当前表述或现象是什么？
+      placeholder: 请写明你看到的原文、链接或截图
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 参考依据或建议修改
+      description: 可附公开标准、官方文档、可复现步骤或建议改法
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息（可选）
+      description: 浏览器、设备或其他上下文
