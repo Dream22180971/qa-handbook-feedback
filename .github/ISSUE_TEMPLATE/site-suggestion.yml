@@ -1,0 +1,24 @@
+name: 网站建议
+description: 对教材结构、阅读体验、页面功能或工具的建议
+title: "[建议] "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 你的建议
+      description: 希望改进什么？最好说明使用场景和期望效果
+      placeholder: 例如：在教材地图增加按岗位筛选，或某段文字在手机上难以阅读
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: 相关页面（可选）
+      placeholder: 例如：/learn/ 或 /tools/
+  - type: textarea
+    id: context
+    attributes:
+      label: 补充信息（可选）
+      description: 设备、浏览器或其他参考
